@@ -174,10 +174,11 @@
           dataRa.toLocaleDateString("pt-BR", { day: "numeric", month: "long" }) });
       }
     }
+    var onde = item.retirada && st !== "vendido" ? el("p", { class: "from", text: item.retirada }) : null;
 
     var info = el("div", { class: "info" },
       el("div", { class: "top" }, titulo, etiqueta),
-      apos,
+      apos, onde,
       item.descricao && el("p", { class: "desc", text: nb(item.descricao) }),
       medidas, notas, mais, contato(item, st), quando
     );

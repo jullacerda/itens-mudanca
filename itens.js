@@ -6,6 +6,8 @@
 //  • Vendeu um item:   troque  status: "disponivel"  por  status: "vendido"
 //                      (ele vai para o fim da lista, com carimbo de VENDIDO)
 //  • Reservou:         status: "reservado"
+//  • Retirada em outro lugar: retirada: "Retirada em São Paulo/SP"
+//                      mostra esse aviso no item (vale só para ele)
 //  • Só sai depois de uma data (ainda em uso): retiradaApos: "2026-12-18"
 //                      mostra "Retirada a partir de 18 de dezembro" no item;
 //                      some sozinho quando a data passa
@@ -33,14 +35,14 @@ const SITE = {
   subtitulo: "Estamos de mudança e vendendo estes itens. Todas as medidas estão em centímetros.",
 
   // Etiqueta escura no topo da página. Apague o texto para escondê-la.
-  retirada: "Retirada em Campinas/SP",
+  retirada: "Retirada em Campinas/SP (exceto onde indicado)",
 
   // Número com DDI + DDD, só dígitos. Exemplo: "5519999999999"
   // Enquanto estiver vazio, o botão "Tenho interesse" não aparece.
   whatsapp: "",
 
   // Data da última atualização (ano-mês-dia). Aparece no rodapé.
-  atualizadoEm: "2026-11-19",
+  atualizadoEm: "2026-12-02",
 };
 
 const ITENS = [
@@ -66,10 +68,11 @@ const ITENS = [
 
   {
     nome: "Cabeceira queen estofada",
-    atualizadoEm: "2026-10-30",
+    atualizadoEm: "2026-12-02",
     status: "disponivel",
     retiradaApos: "2026-12-18",
-    preco: 250,
+    preco: 200,
+    precoObs: "de R$ 250",
     descricao: "Para cama tamanho queen. Duas peças em tecido azul. A largura é a do conjunto.",
     medidas: {
       "Largura": "159,5 cm",
@@ -87,9 +90,10 @@ const ITENS = [
 
   {
     nome: "Bike Specialized Diverge A1",
-    atualizadoEm: "2026-11-19",
+    atualizadoEm: "2026-12-02",
     status: "disponivel",
-    preco: 3700,
+    preco: 2871,
+    precoObs: "de R$ 4.300",
     descricao: "Bike de estrada (speed) de alumínio com freio a disco, boa para asfalto e cascalho leve. Quadro tamanho 49. Usada, em bom estado, com marcas normais de uso (veja as fotos).",
     medidas: {
       "Quadro": "Alumínio, tam. 49",
@@ -110,9 +114,10 @@ const ITENS = [
 
   {
     nome: "Bike speed Cannondale CAAD Optimo 4",
-    atualizadoEm: "2026-11-19",
+    atualizadoEm: "2026-12-02",
     status: "disponivel",
-    preco: 3900,
+    preco: 3026,
+    precoObs: "de R$ 4.700",
     descricao: "Bike de estrada (speed) 2021, com menos de 2.000 km rodados, em excelente estado e com todos os componentes originais. Quadro tamanho 58.",
     medidas: {
       "Quadro": "Alumínio, tam. 58",
@@ -134,7 +139,7 @@ const ITENS = [
   {
     nome: "iMac 21,5 pol. (Late 2013) para conserto",
     atualizadoEm: "2026-11-16",
-    status: "reservado",
+    status: "vendido",
     preco: 450,
     descricao: "Vendido para conserto ou para aproveitar as peças: a tela está quebrada e ele não tem HD. Placa-mãe, processador, memória, fonte e estrutura estão preservados. Serve para trocar o display e instalar um SSD.",
     medidas: {
@@ -172,7 +177,7 @@ const ITENS = [
 
   {
     nome: "Micro-ondas Brastemp Ative! 30 L",
-    atualizadoEm: "2026-11-09",
+    atualizadoEm: "2026-12-02",
     status: "disponivel",
     preco: 200,
     descricao: "Branco, com prato giratório e painel digital com teclas de preparo rápido: receitas prontas (carne moída, macarrão, arroz, peixe, legumes, suflê, pipoca e brigadeiro), descongelar (carne bovina, frango e prato pronto), adiar preparo e +30 seg, +1 min e +5 min.",
@@ -190,6 +195,7 @@ const ITENS = [
       "Um modelo parecido da Brastemp, novo, custa cerca de R$ 730.",
     ],
     olx: "https://www.olx.com.br/vi/1551419382",
+    retirada: "Retirada em São Paulo/SP",
     fotos: ["microondas-1.jpg"],
   },
 
@@ -213,7 +219,7 @@ const ITENS = [
 
   {
     nome: "Geladeira Brastemp frost free",
-    status: "disponivel",
+    status: "reservado",
     retiradaApos: "2026-12-18",
     atualizadoEm: "2026-11-12",
     preco: 1000,
@@ -231,8 +237,8 @@ const ITENS = [
     nome: "Sofá retrátil e reclinável 3 lugares Marathon",
     status: "disponivel",
     retiradaApos: "2026-12-18",
-    atualizadoEm: "2026-11-19",
-    preco: 800,
+    atualizadoEm: "2026-12-02",
+    preco: 600,
     precoObs: "de R$ 1.300",
     descricao: "Cinza, em tecido tipo camurça, com assento retrátil e encosto de cabeça reclinável em 5 posições. Usado, com marcas normais de uso e alguns furinhos no tecido dos assentos (veja a foto).",
     medidas: {
