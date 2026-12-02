@@ -208,10 +208,14 @@ const ITENS = [
     medidas: {
       "Capacidade": "8 serviços",
       "Modelo": "Electrolux LE08S",
+      "Altura": "cerca de 60 cm",
+      "Largura": "55 cm",
+      "Profundidade": "50 cm",
       "Painel": "Touch, com trava de painel",
       "Voltagem": "110 V",
     },
     notas: [
+      "Medidas aproximadas, do padrão da linha de 8 serviços da Electrolux.",
       "Modelo já fora de linha. Um modelo parecido, novo, custa de R$ 1.600 a R$ 2.400.",
     ],
     fotos: ["lavalouca-1.jpg"],
