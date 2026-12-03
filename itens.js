@@ -12,10 +12,11 @@
 //                      mostra "Retirada a partir de 18 de dezembro" no item;
 //                      some sozinho quando a data passa
 //  • Mudou o preço:    edite o número em  preco
-//  • Ordem na página:  os itens mais recentes ficam no topo, pela data
+//  • Ordem na página:  disponíveis primeiro, depois reservados, depois vendidos.
+//                      Em cada grupo, os mais recentes ficam no topo, pela data
 //                      atualizadoEm de cada item (ano-mês-dia). Item novo ou
-//                      alterado? Ponha a data de hoje nele. Vendidos vão
-//                      sempre para o fim. Mesma data: o último da lista vem antes.
+//                      alterado? Ponha a data de hoje nele.
+//                      Mesma data: o último da lista vem antes.
 //  • Novo item:        copie um bloco { ... } inteiro, cole no fim da lista,
 //                      troque os dados e ponha as fotos na pasta  images/
 //  • Remover um item:  apague o bloco { ... } dele
@@ -42,7 +43,7 @@ const SITE = {
   whatsapp: "",
 
   // Data da última atualização (ano-mês-dia). Aparece no rodapé.
-  atualizadoEm: "2026-12-02",
+  atualizadoEm: "2026-12-03",
 };
 
 const ITENS = [
@@ -91,7 +92,7 @@ const ITENS = [
   {
     nome: "Bike Specialized Diverge A1",
     atualizadoEm: "2026-12-02",
-    status: "disponivel",
+    status: "reservado",
     preco: 2871,
     precoObs: "de R$ 4.300",
     descricao: "Bike de estrada (speed) de alumínio com freio a disco, boa para asfalto e cascalho leve. Quadro tamanho 49. Usada, em bom estado, com marcas normais de uso (veja as fotos).",
@@ -115,7 +116,7 @@ const ITENS = [
   {
     nome: "Bike speed Cannondale CAAD Optimo 4",
     atualizadoEm: "2026-12-02",
-    status: "disponivel",
+    status: "reservado",
     preco: 3026,
     precoObs: "de R$ 4.700",
     descricao: "Bike de estrada (speed) 2021, com menos de 2.000 km rodados, em excelente estado e com todos os componentes originais. Quadro tamanho 58.",
@@ -178,7 +179,7 @@ const ITENS = [
   {
     nome: "Micro-ondas Brastemp Ative! 30 L",
     atualizadoEm: "2026-12-02",
-    status: "disponivel",
+    status: "reservado",
     preco: 200,
     descricao: "Branco, com prato giratório e painel digital com teclas de preparo rápido: receitas prontas (carne moída, macarrão, arroz, peixe, legumes, suflê, pipoca e brigadeiro), descongelar (carne bovina, frango e prato pronto), adiar preparo e +30 seg, +1 min e +5 min.",
     medidas: {
@@ -201,7 +202,7 @@ const ITENS = [
 
   {
     nome: "Lava-louças Electrolux 8 serviços",
-    status: "disponivel",
+    status: "reservado",
     atualizadoEm: "2026-11-12",
     preco: 800,
     descricao: "Compacta, de bancada, com acabamento cinza metálico e porta de vidro preto com painel touch (Blue Touch). Lava 8 serviços e tem 6 programas: Acquajet, Express 30 min, Delicado, Eco, Normal e Panelas.",

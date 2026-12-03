@@ -197,8 +197,9 @@
   h1.append(el("em", { text: site.destaque || "à venda" }));
   document.getElementById("lede").textContent = site.subtitulo || "";
 
-  // vendidos no fim; os demais do mais recente para o mais antigo (atualizadoEm do item)
-  function vendido(it) { return status(it) === "vendido" ? 1 : 0; }
+  // disponíveis primeiro, depois reservados, depois vendidos;
+  // dentro de cada grupo, do mais recente para o mais antigo (atualizadoEm do item)
+  function vendido(it) { return ORDEM[status(it)]; }
   function dia(it) { return /^\d{4}-\d{2}-\d{2}$/.test(it.atualizadoEm || "") ? it.atualizadoEm : ""; }
   var itens = lista.map(function (it, i) { return { it: it, i: i }; })
     .sort(function (a, b) {
