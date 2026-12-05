@@ -43,7 +43,7 @@ const SITE = {
   whatsapp: "",
 
   // Data da última atualização (ano-mês-dia). Aparece no rodapé.
-  atualizadoEm: "2026-12-03",
+  atualizadoEm: "2026-12-05",
 };
 
 const ITENS = [
@@ -87,71 +87,6 @@ const ITENS = [
     },
     olx: "https://sp.olx.com.br/grande-campinas/moveis/camas-e-colchoes/cabeceira-queen-estofada-tok-stok-muy-azul-1549270303",
     fotos: ["cabeceira-1.jpg", "cabeceira-2.jpg"],
-  },
-
-  {
-    nome: "Bike Specialized Diverge A1",
-    atualizadoEm: "2026-12-02",
-    status: "reservado",
-    preco: 2871,
-    precoObs: "de R$ 4.300",
-    descricao: "Bike de estrada (speed) de alumínio com freio a disco, boa para asfalto e cascalho leve. Quadro tamanho 49. Usada, em bom estado, com marcas normais de uso (veja as fotos).",
-    medidas: {
-      "Quadro": "Alumínio, tam. 49",
-      "Garfo": "Carbono",
-      "Grupo": "Shimano Claris, 16v",
-      "Relação": "48/32 · 11-32",
-      "Freios": "A disco (Tektro)",
-      "Rodas": "Axis Sport Disc",
-      "Pneus": "Continental Ultra Sport",
-    },
-    notas: ["Acompanha pedais Shimano SPD (de clip)."],
-    olx: "https://sp.olx.com.br/grande-campinas/ciclismo/bike-specialized-diverge-a1-freio-a-disco-claris-16v-tam-49-1549268809",
-    fotos: [
-      "bike-specialized-1.jpg", "bike-specialized-2.jpg", "bike-specialized-3.jpg",
-      "bike-specialized-4.jpg", "bike-specialized-5.jpg",
-    ],
-  },
-
-  {
-    nome: "Bike speed Cannondale CAAD Optimo 4",
-    atualizadoEm: "2026-12-02",
-    status: "reservado",
-    preco: 3026,
-    precoObs: "de R$ 4.700",
-    descricao: "Bike de estrada (speed) 2021, com menos de 2.000 km rodados, em excelente estado e com todos os componentes originais. Quadro tamanho 58.",
-    medidas: {
-      "Quadro": "Alumínio, tam. 58",
-      "Garfo": "Carbono",
-      "Grupo": "Shimano Claris, 16v",
-      "Relação": "50/34 · 11-30",
-      "Freios": "Promax",
-      "Rodas": "Cannondale RS 3.0",
-      "Pneus": "Schwalbe One",
-    },
-    notas: ["Acompanha pedais Shimano SPD (de clip) e porta-garrafa."],
-    olx: "https://sp.olx.com.br/grande-campinas/ciclismo/bicicleta-speed-cannondale-caad-optimo-4-claris-16v-tam-58-pouco-uso-1549267893",
-    fotos: [
-      "bike-cannondale-1.jpg", "bike-cannondale-2.jpg", "bike-cannondale-3.jpg",
-      "bike-cannondale-4.jpg", "bike-cannondale-5.jpg",
-    ],
-  },
-
-  {
-    nome: "iMac 21,5 pol. (Late 2013) para conserto",
-    atualizadoEm: "2026-11-16",
-    status: "vendido",
-    preco: 450,
-    descricao: "Vendido para conserto ou para aproveitar as peças: a tela está quebrada e ele não tem HD. Placa-mãe, processador, memória, fonte e estrutura estão preservados. Serve para trocar o display e instalar um SSD.",
-    medidas: {
-      "Modelo": "A1418 (EMC 2742)",
-      "Processador": "Intel Core i5 2,9 GHz",
-      "Portas": "4 USB 3.0 · 2 Thunderbolt",
-      "Sem fio": "Wi-Fi e Bluetooth",
-    },
-    notas: ["Tela quebrada e sem HD: vendido no estado.", "Acompanha cabo de força."],
-    olx: "https://sp.olx.com.br/grande-campinas/informatica/computadores-e-desktops/imac-21-5-pol-late-2013-a1418-para-conserto-1498316231",
-    fotos: ["imac-1.jpg", "imac-2.jpg", "imac-3.jpg"],
   },
 
   {
@@ -262,5 +197,20 @@ const ITENS = [
       url: "https://www.tokstok.com.br/sofa-retratil-3-lugares-cinza-marathon/p",
     },
     fotos: ["sofa-1.jpg"],
+  },
+
+  {
+    nome: "Persiana rolô blackout Hontec",
+    status: "disponivel",
+    atualizadoEm: "2026-12-05",
+    preco: 150,
+    descricao: "Persiana rolô (tela solar) 100% blackout, bloqueia toda a luz. Cor cinza-acastanhada, com acionamento por cordão.",
+    medidas: {
+      "Marca": "Hontec",
+      "Largura": "160 cm",
+      "Altura": "140 cm",
+      "Tecido": "100% blackout",
+    },
+    fotos: ["persiana-1.jpg"],
   },
 ];
