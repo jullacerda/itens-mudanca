@@ -175,7 +175,7 @@ const ITENS = [
 
   {
     nome: "Sofá retrátil e reclinável 3 lugares Marathon",
-    status: "disponivel",
+    status: "reservado",
     retiradaApos: "2026-12-18",
     atualizadoEm: "2026-12-02",
     preco: 600,
