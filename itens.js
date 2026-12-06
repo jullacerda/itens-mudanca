@@ -200,21 +200,6 @@ const ITENS = [
   },
 
   {
-    nome: "Persiana rolô blackout Hontec",
-    status: "disponivel",
-    atualizadoEm: "2026-12-05",
-    preco: 150,
-    descricao: "Persiana rolô (tela solar) 100% blackout, bloqueia toda a luz. Cor cinza-acastanhada, com acionamento por cordão.",
-    medidas: {
-      "Marca": "Hontec",
-      "Largura": "160 cm",
-      "Altura": "140 cm",
-      "Tecido": "100% blackout",
-    },
-    fotos: ["persiana-1.jpg"],
-  },
-
-  {
     nome: "Mesa alta com tampo de madeira",
     status: "disponivel",
     atualizadoEm: "2026-12-06",
