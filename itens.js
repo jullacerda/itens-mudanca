@@ -43,7 +43,7 @@ const SITE = {
   whatsapp: "",
 
   // Data da última atualização (ano-mês-dia). Aparece no rodapé.
-  atualizadoEm: "2026-12-05",
+  atualizadoEm: "2026-12-06",
 };
 
 const ITENS = [
@@ -212,5 +212,33 @@ const ITENS = [
       "Tecido": "100% blackout",
     },
     fotos: ["persiana-1.jpg"],
+  },
+
+  {
+    nome: "Mesa alta com tampo de madeira",
+    status: "disponivel",
+    atualizadoEm: "2026-12-06",
+    preco: 200,
+    descricao: "Mesa alta (tipo bancada ou bistrô) com tampo de madeira e estrutura de metal preto com travessas em X. Ótima para varanda, cozinha ou home office em pé.",
+    notas: ["Os outros móveis que aparecem nas fotos não fazem parte da venda."],
+    fotos: ["mesa-alta-1.jpg", "mesa-alta-2.jpg"],
+  },
+
+  {
+    nome: "Cadeiras altas estofadas",
+    quantidade: 2,
+    status: "disponivel",
+    atualizadoEm: "2026-12-06",
+    preco: 180,
+    precoObs: "cada · as duas por R$ 340",
+    descricao: "Banquetas altas com encosto, assento em tecido terracota (recém-revestido) e base de metal preto com apoio para os pés. Medidas de cada uma.",
+    medidas: {
+      "Largura": "46,5 cm",
+      "Profundidade": "50 cm",
+      "Altura até o assento": "76 cm",
+      "Altura até o encosto": "101,5 cm",
+    },
+    notas: ["Modelos parecidos, novos, custam cerca de R$ 470 cada."],
+    fotos: ["cadeiras-altas-1.jpg", "cadeiras-altas-2.jpg"],
   },
 ];
