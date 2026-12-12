@@ -92,7 +92,7 @@ const ITENS = [
   {
     nome: "Churrasqueira de mesa sem fumaça",
     atualizadoEm: "2026-11-01",
-    status: "disponivel",
+    status: "reservado",
     preco: 250,
     descricao: "Table Grill original, vermelha, em ótimo estado de funcionamento. Usa carvão e tem ventilação interna que acende rápido e solta pouca fumaça. Boa para apartamento, varanda ou área gourmet.",
     medidas: {
@@ -109,30 +109,6 @@ const ITENS = [
       "churrasqueira-1.jpg", "churrasqueira-2.jpg", "churrasqueira-3.jpg",
       "churrasqueira-4.jpg", "churrasqueira-5.jpg",
     ],
-  },
-
-  {
-    nome: "Micro-ondas Brastemp Ative! 30 L",
-    atualizadoEm: "2026-12-02",
-    status: "reservado",
-    preco: 200,
-    descricao: "Branco, com prato giratório e painel digital com teclas de preparo rápido: receitas prontas (carne moída, macarrão, arroz, peixe, legumes, suflê, pipoca e brigadeiro), descongelar (carne bovina, frango e prato pronto), adiar preparo e +30 seg, +1 min e +5 min.",
-    medidas: {
-      "Modelo": "BMS45B (Ative!)",
-      "Capacidade": "30 L",
-      "Potência": "820 W",
-      "Voltagem": "110 V",
-      "Largura": "53,9 cm",
-      "Altura": "30 cm",
-      "Profundidade": "42 cm",
-    },
-    notas: [
-      "Funciona perfeitamente. Tem cerca de 10 anos de uso.",
-      "Um modelo parecido da Brastemp, novo, custa cerca de R$ 730.",
-    ],
-    olx: "https://www.olx.com.br/vi/1551419382",
-    retirada: "Retirada em São Paulo/SP",
-    fotos: ["microondas-1.jpg"],
   },
 
   {
