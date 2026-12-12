@@ -43,7 +43,7 @@ const SITE = {
   whatsapp: "",
 
   // Data da última atualização (ano-mês-dia). Aparece no rodapé.
-  atualizadoEm: "2026-12-06",
+  atualizadoEm: "2026-12-12",
 };
 
 const ITENS = [
@@ -201,5 +201,50 @@ const ITENS = [
     },
     notas: ["Modelos parecidos, novos, custam cerca de R$ 470 cada."],
     fotos: ["cadeiras-altas-1.jpg", "cadeiras-altas-2.jpg"],
+  },
+
+  {
+    nome: "Mesa elétrica de altura regulável 140 × 60",
+    status: "disponivel",
+    atualizadoEm: "2026-12-12",
+    preco: 650,
+    descricao: "Mesa elétrica preta com altura regulável, em bom estado. Comprada em julho de 2026 e usada em casa. Funciona perfeitamente, sem nenhum defeito.",
+    medidas: {
+      "Tampo": "140 × 60 cm, MDF preto fosco, 25 mm de espessura",
+      "Suporta no tampo": "até 40 kg",
+      "Base": "Vifit, aço preto, com painel de 4 memórias de altura",
+      "Capacidade da base": "até 300 kg",
+      "Altura máxima da estrutura": "118 cm",
+    },
+    notas: [
+      "Silenciosa. A largura da base é ajustável (serve para tampos de 100 a 180 cm).",
+      "O tampo tem algumas marcas leves de uso (aparecem nas fotos).",
+      "Retirada em Campinas, sem entrega nem envio.",
+    ],
+    olx: "https://sp.olx.com.br/grande-campinas/moveis/mesas/mesa-eletrica-altura-regulavel-140x60-tampo-preto-1555750858",
+    fotos: ["mesa-eletrica-1.jpg", "mesa-eletrica-2.jpg"],
+  },
+
+  {
+    nome: "Par de pedestais para caixa de som de estante",
+    quantidade: 2,
+    status: "disponivel",
+    atualizadoEm: "2026-12-12",
+    preco: 330,
+    precoObs: "o par",
+    descricao: "Pedestais de chão para caixas de som de estante (bookshelf), comprados novos em julho de 2026. Em ótimo estado, sem marcas de uso.",
+    medidas: {
+      "Marca e modelo": "SXSX SX55",
+      "Cor": "Preta",
+      "Altura": "regulável, de 86,5 a 110 cm",
+      "Suporta": "até 5 kg por pedestal",
+      "Base": "quadrada, pesada, em ferro",
+    },
+    notas: [
+      "Servem para caixas como Edifier, JBL, Klipsch, Sony e similares.",
+      "As caixas de som das fotos não estão inclusas, só os dois pedestais.",
+    ],
+    olx: "https://sp.olx.com.br/grande-campinas/audio/equipamentos-e-acessorios-de-som/par-de-pedestais-para-caixa-de-som-de-estante-altura-regulavel-1560579372",
+    fotos: ["pedestais-1.jpg", "pedestais-2.jpg", "pedestais-3.jpg"],
   },
 ];
