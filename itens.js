@@ -111,28 +111,6 @@ const ITENS = [
   },
 
   {
-    nome: "Lava-louças Electrolux 8 serviços",
-    status: "reservado",
-    atualizadoEm: "2026-11-12",
-    preco: 800,
-    descricao: "Compacta, de bancada, com acabamento cinza metálico e porta de vidro preto com painel touch (Blue Touch). Lava 8 serviços e tem 6 programas: Acquajet, Express 30 min, Delicado, Eco, Normal e Panelas.",
-    medidas: {
-      "Capacidade": "8 serviços",
-      "Modelo": "Electrolux LE08S",
-      "Altura": "cerca de 60 cm",
-      "Largura": "55 cm",
-      "Profundidade": "50 cm",
-      "Painel": "Touch, com trava de painel",
-      "Voltagem": "110 V",
-    },
-    notas: [
-      "Medidas aproximadas, do padrão da linha de 8 serviços da Electrolux.",
-      "Modelo já fora de linha. Um modelo parecido, novo, custa de R$ 1.600 a R$ 2.400.",
-    ],
-    fotos: ["lavalouca-1.jpg"],
-  },
-
-  {
     nome: "Geladeira Brastemp frost free",
     status: "reservado",
     retiradaApos: "2026-12-18",
