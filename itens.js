@@ -43,7 +43,7 @@ const SITE = {
   whatsapp: "",
 
   // Data da última atualização (ano-mês-dia). Aparece no rodapé.
-  atualizadoEm: "2026-12-12",
+  atualizadoEm: "2026-12-13",
 };
 
 const ITENS = [
@@ -69,11 +69,10 @@ const ITENS = [
 
   {
     nome: "Cabeceira queen estofada",
-    atualizadoEm: "2026-12-02",
+    atualizadoEm: "2026-12-13",
     status: "disponivel",
     retiradaApos: "2026-12-18",
-    preco: 200,
-    precoObs: "de R$ 250",
+    preco: 250,
     descricao: "Para cama tamanho queen. Duas peças em tecido azul. A largura é a do conjunto.",
     medidas: {
       "Largura": "159,5 cm",
@@ -173,16 +172,6 @@ const ITENS = [
       url: "https://www.tokstok.com.br/sofa-retratil-3-lugares-cinza-marathon/p",
     },
     fotos: ["sofa-1.jpg"],
-  },
-
-  {
-    nome: "Mesa alta com tampo de madeira",
-    status: "disponivel",
-    atualizadoEm: "2026-12-06",
-    preco: 200,
-    descricao: "Mesa alta (tipo bancada ou bistrô) com tampo de madeira e estrutura de metal preto com travessas em X. Ótima para varanda, cozinha ou home office em pé.",
-    notas: ["Os outros móveis que aparecem nas fotos não fazem parte da venda."],
-    fotos: ["mesa-alta-1.jpg", "mesa-alta-2.jpg"],
   },
 
   {
