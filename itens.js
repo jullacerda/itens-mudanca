@@ -68,27 +68,6 @@ const ITENS = [
   },
 
   {
-    nome: "Cabeceira queen estofada",
-    atualizadoEm: "2026-12-13",
-    status: "disponivel",
-    retiradaApos: "2026-12-18",
-    preco: 250,
-    descricao: "Para cama tamanho queen. Duas peças em tecido azul. A largura é a do conjunto.",
-    medidas: {
-      "Largura": "159,5 cm",
-      "Altura": "50 cm",
-      "Espessura": "8,5 cm",
-    },
-    notas: ["Com 1 ano e meio de uso. Nova, custa cerca de R$ 550 (em outra cor)."],
-    link: {
-      texto: "Ver o modelo na Tok&Stok",
-      url: "https://www.tokstok.com.br/cabeceira-casal-mescla-azul-escuro-muy/p",
-    },
-    olx: "https://sp.olx.com.br/grande-campinas/moveis/camas-e-colchoes/cabeceira-queen-estofada-tok-stok-muy-azul-1549270303",
-    fotos: ["cabeceira-1.jpg", "cabeceira-2.jpg"],
-  },
-
-  {
     nome: "Churrasqueira de mesa sem fumaça",
     atualizadoEm: "2026-11-01",
     status: "reservado",
